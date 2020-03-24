@@ -5,7 +5,7 @@ namespace h4kuna\Fio\Request\Pay\Payment;
 use h4kuna\Fio\Account;
 use h4kuna\Fio\Exceptions\InvalidArgument;
 use Iterator;
-use Nette\Utils\DateTime;
+use h4kuna\Fio\Utils\DateTime;
 
 /**
  * @implements Iterator<string, mixed>

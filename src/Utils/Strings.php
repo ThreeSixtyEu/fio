@@ -3,7 +3,6 @@
 namespace h4kuna\Fio\Utils;
 
 use h4kuna\Fio\Exceptions\InvalidArgument;
-use Nette\Utils\DateTime;
 
 final class Strings
 {
