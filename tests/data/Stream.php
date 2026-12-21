@@ -3,7 +3,6 @@
 namespace h4kuna\Fio\Test;
 
 use Psr\Http\Message\StreamInterface;
-use Salamium\Testinium\File;
 
 class Stream implements StreamInterface
 {

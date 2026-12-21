@@ -3,8 +3,8 @@
 namespace h4kuna\Fio\Response\Read;
 
 use h4kuna\Fio\Response\Pay\XMLResponse;
-use Salamium\Testinium;
 use h4kuna\Fio\Test;
+use h4kuna\Fio\Test\File;
 use Tester\Assert;
 
 require_once __DIR__ . '/../../../bootstrap.php';
@@ -18,7 +18,7 @@ final class ServerExceptionTest extends Test\TestCase
 
 	public function testResponse(): void
 	{
-		$xml = Testinium\File::load('server-exception.xml');
+		$xml = File::load('server-exception.xml');
 		$xmlResponse = new XMLResponse($xml);
 		Assert::false($xmlResponse->isOk());
 	}

@@ -3,7 +3,7 @@
 namespace h4kuna\Fio;
 
 use h4kuna\Fio\Test;
-use Salamium\Testinium;
+use h4kuna\Fio\Test\File;
 use Tester;
 use Tester\Assert;
 
@@ -35,8 +35,8 @@ class FioPayTest extends Test\TestCase
 		$payment2 = $this->fioPay->createNational(200, '9865/0123')
 			->setDate('2016-01-12');
 		$xml = $this->fioPay->send($payment2);
-		// Testinium\File::save('payment/multi-pay.xml', $xml);
-		Assert::same(Testinium\File::load('payment/multi-pay.xml'), (string) $xml);
+		// File::save('payment/multi-pay.xml', $xml);
+		Assert::same(File::load('payment/multi-pay.xml'), (string) $xml);
 	}
 
 

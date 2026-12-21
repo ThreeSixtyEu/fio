@@ -5,8 +5,8 @@ namespace h4kuna\Fio\Request;
 use GuzzleHttp;
 use h4kuna\Fio\Test;
 use h4kuna\Fio\Test\ClientMock;
+use h4kuna\Fio\Test\File;
 use h4kuna\Fio\Test\Response;
-use Salamium\Testinium\File;
 use Tester\Assert;
 
 require __DIR__ . '/../../bootstrap.php';

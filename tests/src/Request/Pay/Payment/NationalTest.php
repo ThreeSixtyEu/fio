@@ -4,7 +4,7 @@ namespace h4kuna\Fio\Request\Pay\Payment;
 
 use h4kuna\Fio;
 use h4kuna\Fio\Test;
-use Salamium\Testinium;
+use h4kuna\Fio\Test\File;
 use Tester\Assert;
 
 require __DIR__ . '/../../../../bootstrap.php';
@@ -36,18 +36,18 @@ class NationalTest extends Test\TestCase
 		$pay->setDate('2015-01-23');
 		$xml = $this->xmlFile->setData($pay)->getXml();
 
-		// Testinium\File::save('payment/pay-minimum.xml', $xml);
-		Assert::equal(Testinium\File::load('payment/pay-minimum.xml'), $xml);
+		// File::save('payment/pay-minimum.xml', $xml);
+		Assert::equal(File::load('payment/pay-minimum.xml'), $xml);
 
 		// same Property paymentFactory
 		$pay->setAccountTo('987654321')->setBankCode('0123');
 		$xml = $this->xmlFile->setData($pay)->getXml();
-		Assert::equal(Testinium\File::load('payment/pay-minimum.xml'), $xml);
+		Assert::equal(File::load('payment/pay-minimum.xml'), $xml);
 
 		// cloned paymentFactory Property
 		$pay = $this->fioPay->createNational(500, '987654321', '0123');
 		$xml = $this->xmlFile->setData($pay)->getXml();
-		$expectedXml = Testinium\File::load('payment/pay-minimum.xml');
+		$expectedXml = File::load('payment/pay-minimum.xml');
 		Assert::same(str_replace('2015-01-23', date('Y-m-d'), $expectedXml, $count), $xml);
 		Assert::same(1, $count);
 	}
@@ -66,8 +66,8 @@ class NationalTest extends Test\TestCase
 			->setVariableSymbol(123456789)
 			->setPaymentType(National::PAYMENT_PRIORITY);
 		$xml = $this->xmlFile->setData($pay)->getXml();
-		// Testinium\File::save('payment/pay-maximum.xml', $xml);
-		Assert::same(Testinium\File::load('payment/pay-maximum.xml'), $xml);
+		// File::save('payment/pay-maximum.xml', $xml);
+		Assert::same(File::load('payment/pay-maximum.xml'), $xml);
 	}
 
 

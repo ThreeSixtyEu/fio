@@ -21,8 +21,9 @@
     "nette/utils": "^2.0 | ^3.0"
   },
   "require-dev": {
-    "salamium/testinium": "^0.1",
-    "phpstan/phpstan": "^0.12"
+    "nette/tester": "^2.3",
+    "phpstan/phpstan": "^0.12",
+    "tracy/tracy": "^2.7"
   },
   "autoload": {
     "psr-4": {
