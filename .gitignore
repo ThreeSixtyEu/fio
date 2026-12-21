@@ -4,3 +4,4 @@ composer.lock
 /tests/**/output/
 /tests/origin/account.ini
 /coverage.html
+/.idea
